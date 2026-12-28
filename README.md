@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://klenus.com.br"><img src="img/tec-site.png" height="52" alt="Site: klenus.com.br"></a>
   <a href="https://www.linkedin.com/in/matheus-pereira-dos-santos-48a0853aa/"><img src="img/tec-linkedin.png" height="52" alt="LinkedIn"></a>
   <a href="https://wa.me/556992527523"><img src="img/tec-whatsapp.png" height="52" alt="WhatsApp"></a>
   <a href="mailto:pereiramathe2030@gmail.com"><img src="img/tec-gmail.png" height="52" alt="E-mail"></a>
