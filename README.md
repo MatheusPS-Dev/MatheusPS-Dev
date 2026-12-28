@@ -1,27 +1,67 @@
-# Matheus Pereira
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="img/banner-celular.svg">
+    <img src="img/banner.svg" width="100%" alt="Matheus Pereira, desenvolvedor e profissional de TI em Ariquemes, Rondônia">
+  </picture>
+</p>
 
-Desenvolvedor e profissional de TI em Ariquemes, Rondônia. Faço sites, sistemas e aplicativos, e cuido da rede e dos servidores onde eles rodam.
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-pereira-dos-santos-48a0853aa/"><img src="img/tec-linkedin.png" height="44" alt="LinkedIn"></a>
+  <a href="https://wa.me/556992527523"><img src="img/tec-whatsapp.png" height="44" alt="WhatsApp"></a>
+  <a href="mailto:pereiramathe2030@gmail.com"><img src="img/tec-gmail.png" height="44" alt="E-mail"></a>
+</p>
 
-Trabalho na TI da Tratormag e curso Análise e Desenvolvimento de Sistemas no IFRO Campus Ariquemes.
-
-**[LinkedIn](https://www.linkedin.com/in/matheus-pereira-dos-santos-48a0853aa/)** · **[WhatsApp](https://wa.me/556992527523)** · **[E-mail](mailto:pereiramathe2030@gmail.com)**
+Faço sites, sistemas e aplicativos, e cuido da rede e dos servidores onde eles rodam. Trabalho na TI da **Tratormag** e curso **Análise e Desenvolvimento de Sistemas** no IFRO Campus Ariquemes.
 
 ## Projetos
 
-| Projeto | O que é | Feito com |
-| --- | --- | --- |
-| [Hora do Rush Notícias](https://horadorushnoticias.com.br) | Portal de notícias feito para um cliente de Ariquemes. Em dupla com [Pedro Lima](https://github.com/pedrohll4). | PHP, MySQL |
-| [Arvô](https://github.com/MatheusPS-Dev/Arvo) | Gestão de insumos agrícolas, criada para o AgroHack. [Demonstração](https://arvo-hackagro.vercel.app/). | Flutter, Dart |
-| [Entre Páginas](https://github.com/MatheusPS-Dev/Trabalho-final-de-Programa-o-3) | Clube de leitura com notas e resenhas. Trabalho de Programação III. | Python, Django |
-| [Cardápio IFRO](https://github.com/MatheusPS-Dev/CardapioIFRO) | Cardápio da semana do campus. Trabalho em grupo. [Abrir](https://school-menu-opal.vercel.app/). | JavaScript, Firebase |
-| Radar Orbital | Busca no acervo da NASA e posição da Estação Espacial ao vivo. Trabalho de Programação Mobile I. | Flutter, Firebase |
-| Lumo | Finanças pessoais, com parcelas, faturas e cofrinhos. Código privado. | PHP, MySQL |
-| Ponto | Presença de funcionários por quinzena, no celular. Código privado. | PHP, MySQL |
+<p align="center">
+  <a href="https://horadorushnoticias.com.br"><img src="img/projeto-rush.webp" width="400" alt="Hora do Rush: portal de notícias feito para um cliente de Ariquemes, em PHP e MySQL, com Pedro Lima. Abrir o portal."></a>
+  <a href="https://arvo-hackagro.vercel.app/"><img src="img/projeto-arvo.webp" width="400" alt="Arvô: previsão de estoque de insumos agrícolas, em Flutter e Dart. Abrir a demonstração."></a>
+  <img src="img/projeto-radar.webp" width="400" alt="Radar Orbital: imagens da NASA e Estação Espacial ao vivo, em Flutter e Firebase.">
+  <a href="https://github.com/MatheusPS-Dev/Trabalho-final-de-Programa-o-3"><img src="img/projeto-paginas.webp" width="400" alt="Entre Páginas: clube de leitura com notas e resenhas, em Python e Django. Ver o código."></a>
+  <img src="img/projeto-lumo.webp" width="400" alt="Lumo: finanças pessoais com parcelas, faturas e cofrinhos, em PHP, MySQL e JavaScript.">
+  <img src="img/projeto-ponto.webp" width="400" alt="Ponto: presença de funcionários por quinzena, em PHP, MySQL e service worker.">
+</p>
 
-Na Tratormag, participo do painel de separação de pedidos (Python e FastAPI, com Pedro Lima) e do LOGIMAG (aplicativo Android em Flutter). São sistemas internos, sem código público.
+- **Para abrir:** [Hora do Rush](https://horadorushnoticias.com.br), feito em dupla com [Pedro Lima](https://github.com/pedrohll4), [Arvô](https://arvo-hackagro.vercel.app/) e [Cardápio IFRO](https://school-menu-opal.vercel.app/), trabalho em grupo.
+- **Código aberto:** [Arvô](https://github.com/MatheusPS-Dev/Arvo), [Entre Páginas](https://github.com/MatheusPS-Dev/Trabalho-final-de-Programa-o-3) e [Cardápio IFRO](https://github.com/MatheusPS-Dev/CardapioIFRO).
+- **Código privado:** Lumo e Ponto, com telas preenchidas com dados fictícios.
+- **Na Tratormag:** painel de separação de pedidos em Python e FastAPI, com Pedro Lima, e LOGIMAG, aplicativo Android em Flutter. São sistemas internos.
 
 ## O que eu uso
 
-- **Sites e sistemas:** PHP, Laravel, Python, Django, FastAPI, JavaScript, MySQL, WordPress
-- **Aplicativos:** Flutter, Dart, Firebase, PocketBase, SQLite
-- **Rede e servidores:** MikroTik, Proxmox, Linux, Docker, cPanel, Cloudflare
+**Sites e sistemas**
+
+<p>
+  <img src="img/tec-php.png" height="38" alt="PHP">
+  <img src="img/tec-laravel.png" height="38" alt="Laravel">
+  <img src="img/tec-python.png" height="38" alt="Python">
+  <img src="img/tec-django.png" height="38" alt="Django">
+  <img src="img/tec-fastapi.png" height="38" alt="FastAPI">
+  <img src="img/tec-javascript.png" height="38" alt="JavaScript">
+  <img src="img/tec-mysql.png" height="38" alt="MySQL">
+  <img src="img/tec-wordpress.png" height="38" alt="WordPress">
+</p>
+
+**Aplicativos**
+
+<p>
+  <img src="img/tec-flutter.png" height="38" alt="Flutter">
+  <img src="img/tec-dart.png" height="38" alt="Dart">
+  <img src="img/tec-firebase.png" height="38" alt="Firebase">
+  <img src="img/tec-pocketbase.png" height="38" alt="PocketBase">
+  <img src="img/tec-sqlite.png" height="38" alt="SQLite">
+</p>
+
+**Rede e servidores**
+
+<p>
+  <img src="img/tec-mikrotik.png" height="38" alt="MikroTik">
+  <img src="img/tec-proxmox.png" height="38" alt="Proxmox">
+  <img src="img/tec-linux.png" height="38" alt="Linux">
+  <img src="img/tec-docker.png" height="38" alt="Docker">
+  <img src="img/tec-cpanel.png" height="38" alt="cPanel">
+  <img src="img/tec-cloudflare.png" height="38" alt="Cloudflare">
+  <img src="img/tec-git.png" height="38" alt="Git">
+</p>
